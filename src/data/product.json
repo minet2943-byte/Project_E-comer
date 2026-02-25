@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "name": "Monster",
+        "star": 5,
+        "quantity":1,
+        "price": 10.50,
+        "image": "https://i.pinimg.com/736x/e4/70/a1/e470a1df6beeb07111cb8c0a963d5034.jpg"
+    },
+    {
+        "id": 2,
+        "name": "NesCofe",
+        "star": 4,
+        "quantity":1,
+        "price": 20.20,
+        "image": "https://i.pinimg.com/736x/dd/34/64/dd3464b0791d3751e23ccfb6af334268.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Fanta",
+        "star": 4,
+        "quantity":1,
+        "price": 30,
+        "image": "https://i.pinimg.com/736x/ad/85/6f/ad856fdcfe2e550f4ea5089ca84c581e.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Sprite",
+        "price": 40.50,
+        "quantity":1,
+        "star": 5,
+        "image": "https://i.pinimg.com/1200x/20/84/62/208462755f3f56d78f0e287a73ba2e43.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Eleccta",
+        "price": 50.50,
+        "quantity":1,
+        "star": 4,
+        "image": "https://i.pinimg.com/736x/e6/b1/e9/e6b1e9a6478af76e86206fa01e42bd04.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Monster Crystal",
+        "price": 60.50,
+        "quantity":1,
+        "star": 3,
+        "image": "https://i.pinimg.com/1200x/57/fd/9d/57fd9d07e7630f42bae7160679ebd50b.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Lemon Soda",
+        "price": 50.50,
+        "star": 4,
+        "quantity":1,
+        "image": "https://i.pinimg.com/736x/b9/b5/8e/b9b58e650966f44bbf652539a07f7bff.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Berry Bang",
+        "price": 60.50,
+        "quantity":1,
+        "star": 3,
+        "image": "https://i.pinimg.com/1200x/f0/a3/18/f0a318eaad59aa35a9a5965fb03cc456.jpg"
+    }
+]
